@@ -1,3 +1,0 @@
-# Beast
-# Beast
-# Beast
